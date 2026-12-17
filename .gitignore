@@ -1,0 +1,37 @@
+node_modules/
+.env
+**/.DS_Store
+
+# Pipeline output: lives on the `data` branch, `npm run data:pull` fetches it.
+# Same list as scripts/data-paths.json.
+/data/ra/profile.json
+/data/ra/games.json
+/data/ra/games/
+/data/ra/watchlist.json
+/data/ra/achievements/
+/data/ra/playtime/
+/data/ra/history/
+/data/steam/profile.json
+/data/steam/games/
+/data/steam/achievements/
+/data/steam/playtime/
+/data/steam/history/
+/data/xbox/profile.json
+/data/xbox/games/
+/data/xbox/achievements/
+/data/xbox/history/
+# Untouched copy of the data branch for the admin Data Diff; deploy build folders
+/.data-snapshot/
+/_data/
+/_site/
+data/hub/series-games.json
+data/steam/beaten.json
+data/xbox/beaten.json
+data/hub/recap-colours.json
+# Memory Card: built from memory-card/page.html by scripts/build-recap.js and render-recap.js
+/memory-card/index.html
+/memory-card/years.json
+/memory-card/[0-9][0-9][0-9][0-9]/
+/memory-card/share/
+/.posters/
+/version.json

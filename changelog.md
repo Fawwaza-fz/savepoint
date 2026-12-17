@@ -1,0 +1,420 @@
+# Changelog
+
+## v26.12.16
+Numbers roll to their new values, lists arrive one piece after another, and everything presses in under your finger
+
+### RetroAchievements
+
+- improved: **Header numbers** roll up from where they were on your last visit
+  Points, achievements and mastered count up to today's values when they grew since you last opened the profile.
+- improved: **Overview** arrives block by block on the first load
+
+### Steam
+
+- improved: **Header numbers** roll up from where they were on your last visit
+- improved: **Overview** arrives block by block on the first load
+- improved: **Completions** box grows and shrinks smoothly on Show all
+
+### Xbox
+
+- improved: **Header numbers** roll up from where they were on your last visit
+- improved: **Overview** arrives block by block on the first load
+- improved: **Completions** box grows and shrinks smoothly on Show all
+
+### Hub
+
+- improved: **Totals** roll up from where they were on your last visit
+  Hours, unlocks and completed count up to today's numbers when they grew since you last opened the app.
+- improved: **Playing and Series** cards rise in one after another
+
+### Completions
+
+- improved: **Counts** roll to their new values when you change a filter
+- improved: **Game art** fades in once it has loaded
+- improved: **Cards** press in under your finger
+
+### Activity
+
+- improved: **Summary numbers** roll and the 14-day bars move when you change platform
+  Before, the whole card flashed and redrew. The heatmap's squares now fade to their new colours too.
+- improved: **Playing tiles** rise in one after another when the view first opens
+- improved: **First days** of the timeline fade in one after another
+
+### Analytics
+
+- improved: **Hours played and unlocks** roll to their new values when you change the period
+- improved: **Charts** grow in: columns up from the axis, ranked bars out from the left
+- improved: **Hide menu** grows out of its chip
+
+### Structure
+
+- improved: **Cards, rows and filter chips** press in slightly under your finger
+  Hover lifts are kept for a mouse only; on the phone they used to stick after a tap.
+- improved: **Bottom bar** icons press in when tapped
+- improved: **Less motion** setting keeps short fades instead of none
+  With the phone's reduce-motion setting things no longer pop in: they fade briefly, and nothing slides, scales or rolls.
+
+## v26.12.15
+Sheets shoot up and land, and swipes finish at the speed of your finger
+
+### Hub
+
+- improved: **Game rows and tiles** answer the tap at once
+  They press in slightly, and the sheet's code starts loading the moment your finger lands.
+
+### Activity
+
+- improved: **View switch** slides its lit segment to the view you pick
+
+### Structure
+
+- improved: **Sheets** shoot up from the bottom and land with a slight settle
+  Game, series and share sheets leave the bottom fast, as if flicked, then ease into place.
+- improved: **Swipes and drags** finish at the speed you let go
+  Swiping between tabs, or dragging a sheet down, ends on a spring that keeps your finger's speed: a flick lands fast, a slow drag eases in.
+- improved: **Bottom bar** slides its marker to the new tab when you switch pages
+- improved: **Profile menu** grows out of the Profile tab
+- fix: **Loading placeholders** stay still when the phone asks for less motion
+- fix: **Profile menu** shows placeholder rows instead of "Loading…"
+
+## v26.12.14
+Activity shows each play session of a day, and Completions counts only the hours played in that year
+
+### Steam
+
+- fix: **Renamed games** show their current store name everywhere
+  Steam kept a renamed game's old name in its achievement list, so a renamed game could show its old name in its sheet.
+- fix: **Game sheets** show the game's banner behind the header when it has no hero art
+  It showed the library mosaic meant for games with no art at all. The Series sheets had the same problem.
+
+### Completions
+
+- fix: **Hours played** count only the play logged in that year
+  The year line and the share cards added up each game's lifetime playtime, so a game played for years showed all of it under the year it was finished. Now it's the time played that year, marked "since" the day logging began when that falls inside the year; years before it show no hours.
+- improved: **Most played** replaces Longest on the Months share card
+  The game with the most hours that year, not the one with the most hours ever.
+
+### Activity
+
+- new: **Sessions** fold under a game played more than once in a day
+  Tap "2 sessions" under the row to see each one: when it ran, how long, and how many achievements it brought. Tapping the row itself still opens the game.
+- fix: **Playing** splits a session past midnight between the two days
+  The weekly strip and days played count each day's share, like the rest of Activity.
+- fix: **Playing** rounds progress down, like the game sheet
+  A game at 10 of 35 shows 28%, not 29%, so 100% only ever means finished.
+
+### Structure
+
+- fix: **Memory Card** splits a session past midnight between the two days
+  A New Year's Eve session now counts its hours before midnight in the old year. Days played, streaks and the year's day strip get each day's share too.
+
+## v26.12.13
+Completions can be shared as a timeline, one year at a time, and Memory Card lists finished games as a timeline
+
+### Steam
+
+- fix: **Steam Family games** with achievements are no longer taken for achievement farms
+  A shared game has no lifetime playtime on Steam, so the farm rule read it as zero hours and left it out of Memory Card, Analytics and Playing.
+- improved: **Beaten** markers for 69 more games, from the games Maza and Budi play
+  Cyberpunk 2077, God of War, Skyrim, Witcher 3, DOOM and more now count as beaten once their ending is reached. Multiplayer and endless games still have none.
+- fix: **Star Ocean The Second Story R** and **Light Fairytale Episode 1** count as beaten after one ending
+  Both needed a second playthrough as the other hero. Now finishing the story once is enough.
+
+### Completions
+
+- new: **Timeline** and **Months** share cards for finished games
+  Timeline is the page's month timeline as a story or post, newest first. Months shows the year's twelve months with every finished game stacked on its month, as the wide card.
+- new: **Share a year**: pick a year in the share sheet, or tap the share button on an open year
+  The sheet's year row lists every year with its count. The Shelf card follows the picked year too.
+- fix: **Share cards** fall back to the store banner when a Steam cover is missing
+
+### Structure
+
+- improved: **Memory Card** shows finished games as a timeline
+  The year's months down a line in the year's colour, each game as a row with its day, art, tier and the achievement that closed it. Steam and Xbox beaten games now name the achievement that beat them, and Homebrew and Hack games show their tag.
+- improved: **Memory Card** marks beaten games with a medal, like the rest of the site
+- improved: **Memory Card** story and video show finished games as a timeline too
+  The Seen through slide, its video and its pictures list the year's games down the same line as the page, from January on.
+- new: **Timeline** share picture for Memory Card
+  A sixth style, tall and wide, with every finished game of the year. Shelf now shows the top five games only.
+- fix: **Memory Card** shows the newest version on the first open after an update
+  Before, the app showed the copy it had kept from last time, and the new one only on the next visit.
+
+## v26.12.09
+Analytics gets five more share cards for any period, All time too
+
+### RetroAchievements
+
+- improved: **Share cards** put a subset's name on its own line under the game
+  In rows, captions, stickers and series tiles the subset now sits in gold under the name with its Subset tag, instead of beside it where it was often cut off. Thirty, Season and Week show subsets and tags too.
+
+### Analytics
+
+- new: **Clock**, **Week**, **Lead**, **Bands** and **Rarest** share cards for every period
+  When you play (a 24-hour ring, or the week hour by hour with your busiest two hours), what you played most (the top game big, or every game as a band as tall as its share) and your rarest finds. Each comes as a story, post and wide card.
+- new: **All time** can be shared now
+  It offers the Rarest card, and the playtime cards since tracking began.
+
+## v26.12.08
+RetroAchievements games get four more share cards built around their icon, and subsets and tags show like everywhere else
+
+### RetroAchievements
+
+- fix: **Share cards** show subsets and tags like the rest of the site
+  The game's name, then the subset's name in gold with a Subset tag, and Homebrew, Hack, Demo or Prototype as a small coloured tag. Before, a subset printed its raw "[Subset - …]" name and the tags were dropped.
+- fix: **Game sheet** opened from the hub, Activity or Analytics shows a subset like the RA profile does
+- new: **Poster**, **Plate**, **Cover story** and **Split** share cards for RetroAchievements games
+  Built around the game's icon, large and crisp over its blurred screenshot, since RetroAchievements games have no cover art.
+- improved: **Banner** and **Bento** show the game's icon beside its name
+- improved: **Ticket** share card shows the achievement's icon
+  The icon sits on the edge of the game art beside the achievement's name, on every platform. Xbox games now show the game's art on top too, with the achievement's picture as the icon.
+
+## v26.12.07
+Share a whole series, share cards find Steam covers that moved, and games without a cover get Poster and Plate built around their banner
+
+### Steam
+
+- fix: **Share cards** no longer show an empty cover
+  A cover Steam moved is found again. A game with no cover skips Cover story and Split instead of showing an empty card or Steam's blurred stand-in.
+- new: **Poster** and **Plate** for games without a cover
+  The game's store capsule across the card or in a wide frame, so these games keep three story designs.
+
+### Hub
+
+- new: **Share** a series from its sheet on the Series page and the RA, Steam and Xbox Series tabs
+  Four designs: Lead (the game you got furthest in, the rest of the series around it), Years (the series by the year you started each game), Shelf (every game you started as art) and Branches (the sub-series, for series that have them). With a sub-series picked, the cards show only that one.
+- improved: **Series share cards** show a RetroAchievements lead game by its icon
+  The icon over the game's blurred screenshot, instead of the screenshot alone, which was often mostly menus.
+
+### Pipelines
+
+- fix: **Steam** finds portrait covers that moved or were renamed
+
+## v26.12.06
+Share cards for any game, unlock, Analytics period, your finished games and your week; hidden games are gone from every page; late-night sessions count on the right day in Recent activity; new code is never replaced by an older deploy
+
+### Hub
+
+- fix: **Recent activity** splits sessions that run past midnight
+  A session from 22:40 to 00:19 now counts 80 minutes on the first day and 19 on the next, the same as on the Activity page. The first day shows 24:00 as its last time.
+
+### Completions
+
+- new: **Share** your finished games as a shelf
+  The button in the header draws every game the filters show as a wall of covers, gold for mastered or perfect and silver for beaten, with the counts.
+
+### Activity
+
+- new: **Share** your last 7 days
+  The button beside the platform filter draws the week as bars of time played, unlocks above them and your most played games.
+
+### Analytics
+
+- new: **Share** this period as a picture
+  The button beside the dates draws 30 days, 3 months, 12 months or this year as a story, post or wide card, with the same numbers as the page.
+
+### Pipelines
+
+- fix: **Deploys** always publish the latest code
+  A change pushed while a data update was running could be replaced minutes later by the older version of the site.
+
+### Structure
+
+- improved: **Hidden games** are gone from every page, not just Analytics
+  A game on the Hidden list no longer shows in the profiles, Activity, Completions, Series or the hub, and its achievements, hours and completions leave every total. Idle and farm games are unchanged. Analytics still has Show hidden.
+- new: **Share cards** from every game sheet
+  The round button beside ✕ opens the game as a picture to share or save: progress, beaten or mastered designs, or one of its unlocks with its rarity. Story, post and wide sizes, plus stickers.
+- new: **Showcase** and **Path** cards replace the RetroAchievements Wall
+  Showcase puts your rarest unlock (or the ending) up big with the rest of what you earned below, and the locked ones as a small meter instead of a wall of grey badges. Path draws the story achievements as a road to the ending, with the next step marked.
+- improved: **Share cards** offer the same designs for every game, playing or finished
+  Poster, Ring, Plate, Cover story, Split, Banner and the stickers now come for games in progress, beaten and completed alike, in the platform colour, silver or gold. Ending, Results, Road and Stamp still need a finish; Road now covers beaten games too, up to the ending. The Diptych design is gone.
+- fix: **Meter sticker** shows a square game icon whole instead of cropping it
+- improved: **Beaten** share cards carry the medal, and Plate's frame takes the status colour
+  The medal replaces the check mark on the Stamp, the Road and beaten labels. Plate's frame is gold for completed games, silver for beaten and the platform's colour while playing.
+- fix: **Completed** games' Plate, Cover story, Banner and Road show their gold again
+- fix: **Ending** cards no longer leave one word alone on the last line
+- new: **Share card poster** in the README, made by `npm run posters` from your own games
+- improved: **Profile tab** shows the platform's logo and opens its menu in place
+  On a profile page the bottom-nav tab shows the RetroAchievements, Steam or Xbox logo in the platform's colour, and a person icon elsewhere. A small caret marks it as a menu, turning over while it's open, and the platform list now rises from the tab itself instead of the middle of the bar.
+
+## v26.12.05
+Activity opens on Playtime
+
+### Activity
+
+- improved: **Playtime** is the first view and opens by default
+  The switch now reads Playtime, Unlocks, Playing, and swiping follows that order. Old links to a view still work.
+
+## v26.12.03
+A failed upload no longer leaves the site showing old data
+
+### Pipelines
+
+- fix: **Deploys** try again when GitHub loses the upload
+  A hiccup on GitHub's side kept new play sessions off the site for hours; the deploy now waits and tries again, up to three times.
+
+## v26.12.02
+Swipe between the Activity views on your phone, and much lighter pages for beaten games
+
+### Steam
+
+- improved: **Profile** opens without downloading every beaten game's file
+  The Completions panel now reads one small list of beaten games.
+
+### Xbox
+
+- improved: **Profile** opens without downloading every beaten game's file
+
+### Hub
+
+- improved: **Recent activity** ends with the 7-day bar on your phone too
+  Your last 7 days at a glance and All activity ›, like the Playing and Series sections, instead of Show more.
+- improved: **Opens much lighter on your phone**
+  It no longer loads the desktop-only Completions and Analytics strips there.
+
+### Completions
+
+- improved: **Loads in a moment** instead of fetching every beaten game's file
+  Beaten games come from one small list worked out when your site is published.
+
+### Activity
+
+- new: **Swipe** sideways to move between Unlocks, Playtime and Playing
+  Works like the profile tabs: the next view slides in beside your finger. Swiping while deep in the timeline brings the new view in at its top.
+
+## v26.11.22
+Memory Card sections share as story videos
+
+### Structure
+
+- new: **Memory Card** sections share as story videos
+  Share › Video: pick a part of the latest year and share it as a 10-second video, animated just like the story, ready for an Instagram or Facebook story.
+- improved: **Memory Card** story pictures and videos stay clear of the story's bars and reply bar
+  The tall pictures and the videos keep the top and the bottom free for Instagram and Facebook, with one item fewer where a card was full.
+- improved: **Memory Card** Share opens faster
+  Its picture choices are small thumbnails now.
+- improved: **Memory Card** deploys render only the years that changed
+  Pictures of unchanged years are reused from your site.
+- improved: **Memory Card** for the running year opens in October
+  Until then the latest card is last year's.
+
+## v26.11.21
+Every game opens its own sheet in place, and Completions uses the same marks everywhere
+
+### Hub
+
+- improved: **Every game opens its sheet** instead of leaving the app
+  Tap a game anywhere (Recent activity, Playing, Activity, Completions, Analytics, Series, unlock rows, the want-to-play list) to see its achievements right there. The links to RetroAchievements, Steam and Xbox are now inside the sheet.
+
+### Completions
+
+- improved: **Same marks everywhere** for completed, beaten and played
+  The year line now reads ★ completed, medal beaten and clock played, like the closed years. The Beaten tag and the group labels carry their mark too.
+- improved: **Hardcore** is the same flame tag on beaten rows as on completed cards
+  Small enough that the console name still fits on the row.
+- fix: **Rarity colours** match the rest of the site
+  Ultra rare is under 5% (gold), then Very rare, Rare, Uncommon and Common, as on Analytics and Activity.
+
+### Structure
+
+- new: **Update notice** when a new version is out
+  "New save point reached" slides up with the new version number. Tap Load to reload with the new files; the Refresh button stays.
+- fix: **Memory Card** link previews show the new picture after a change
+  Discord and WhatsApp kept the first picture they saw for a link. The picture's address now changes whenever the picture does.
+
+## v26.11.20
+
+Eight more Steam games can be marked beaten
+
+### Steam
+
+- improved: **Beaten** marks for Eiyuden Chronicle: Rising and Little Noah: Scion of Paradise
+  Each counts as beaten once its final-boss achievement unlocks: This Treasure I've Found and New Journey's Beginning.
+- improved: **Beaten** marks for six more story games
+  Crimson Desert, Monster Hunter Wilds, Red Dead Redemption 2, Ghost of Tsushima, Assassin's Creed Unity and The Division 2 (all three strongholds).
+
+## v26.11.17
+Memory Card's year list is readable by other pages
+
+### Structure
+
+- improved: **Memory Card** publishes every year's title, colour and numbers in `years.json`
+  Another page of yours, a home page for example, can draw your years from it.
+
+## v26.11.16
+Memory Card's story opens every slide with a line of moving type, plays differently each year, and goes wide on a desktop
+
+### Hub
+
+- new: **Memory Card** story slides open on a cover with a line of moving type
+  A full-colour card with one short line about the year, then it opens through a shape onto the slide.
+- new: **Memory Card** story plays differently every year, and for every player
+  The lines, colours, shapes and the way pieces fly in are drawn from the year and your name, so no two years match and no two players share a story.
+- new: **Memory Card** story covers in many more lines and styles
+  About 1,700 lines to draw from, and covers that change their typeface, layout, tilt, pattern and the way the number is marked, some with a giant ghost number or a scrolling band.
+- improved: **Memory Card** year colour comes from the year's top game
+  Each year takes the main colour of its top game's art. Before, six colours took turns by year number.
+- new: **Memory Card** story opens wide on a desktop
+  Each slide is laid out in two halves to fill the screen. A button in the top bar switches back to the tall cards.
+- new: **Memory Card** story cards as wide pictures
+  Sharing a slide while the story plays wide sends a 1200 × 630 picture, and the Share sheet's Story section offers the wide ones on a desktop.
+- fix: **Memory Card** name in the top bar no longer wraps on narrow phones
+- improved: **Memory Card** for the running year opens in July
+  A year gets its card once six months of it are done; until then the latest card is last year's.
+- fix: **Memory Card** rarest finds in the story no longer squeeze into two columns on a desktop
+
+## v26.11.15
+Memory Card, a page to share for each year in games, played back as slides with pictures in five styles, and a list of games to hide from the numbers
+
+### Hub
+
+- new: **Memory Card** a page for each year in games, made to share
+  Top five games, the year's days as save blocks, finished games, rarest unlocks, when you play and a title for the year. Share it as a story or wide picture, or as a link that previews that year. Open it from the link under the totals in the header.
+- new: **Memory Card** plays the year back as slides, each one a card to share
+  Press Play: the year, the top five, finished games, the save blocks with your rhythm, and the rarest finds, one full card each. Tap to step, hold to pause. The share button sends the card on screen as a picture, and the last slide fans out the year's cards over one Share button.
+- new: **Memory Card** share pictures in five styles: Card, Cover, Blocks, Shelf and Title
+  The Share sheet has three sections, Tall, Wide and Story, each with its pictures as thumbnails to pick from. Shelf shows the year's games as art tiles; Title makes the title you earned the picture.
+- improved: **Memory Card** game rows and finished games show their art
+  Each top game has its art fading into the row; finished games are tiles with a gold or silver edge. Corners are less round.
+- fix: **Memory Card** no more "undefinedm" for top games played before tracking
+  A game in the top five with unlocks but no logged play shows its unlock count instead.
+- fix: **Memory Card** shows the picture set in Site Config, like the hub
+
+### Analytics
+
+- new: **Hidden games** leave a game out of every number by hand
+  Picked in the admin, any platform. Turn it off in the Hide menu like farms.
+- improved: **Idle games** keep their unlocks, only their playtime is left out
+
+### Admin
+
+- new: **Hidden Games** page, and a **Timezone** field in Site Config for Memory Card
+
+## v26.11.14
+Games from a Steam Family library in your play log, Steam icons that load again, ten more games that can be beaten, and template updates as a pull request
+
+### Steam
+
+- fix: **Icons** for newer games and achievements load again
+  Steam stopped serving newer icons from the address the site used; every Steam icon now comes from Steam's current one.
+- fix: **Steam Family games** show up in your play log and recently played
+  Games you play from someone else's library never appeared, because Steam leaves them out of your own games. Their session times are approximate, to the half hour, because Steam doesn't say when they were last played.
+- new: **Beaten markers** for ten more games
+  Terraria, Raft, Stardew Valley, Far Cry 3, Monster Hunter Rise, Sekiro, Left 4 Dead 2, Shining Resonance Refrain, TBH: Task Bar Hero and Metro: Last Light (the original release; Redux already had one).
+
+### Structure
+
+- new: **Template updates** arrive as a pull request every Monday
+  Merge it to update your site. Your config, series, art picks and avatar are kept. See Getting updates in the README.
+
+## v26.11.11
+Your Savepoint hub, ready to fill with your own games.
+
+### Structure
+
+- new: **Savepoint** hub for RetroAchievements, Steam and Xbox
+  The hub, a profile page per platform, Activity, Completions, Analytics, Series and this changelog, fed by your own data every hour.
+- new: **Admin panel** for series, art, config and data runs
+  Runs on your computer with `npm run admin`; never deployed.
+- new: **Top bar** starts with the Savepoint wordmark, then your name
+- new: **Posters** for your README from your own site: `npm run posters`
